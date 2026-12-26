@@ -1,3 +1,32 @@
+**English** &nbsp; / &nbsp; [Español](README.es.md)
+
+<h1 align="center">Access ports and VLAN boundaries</h1>
+
+Compare the planned role of each switch port with its operational mode. Separate endpoint ports from approved inter-switch trunks and review their allowed VLANs.
+
+## Verification record
+
+Use this worksheet alongside the original lab in your own isolated network. Keep the switch, VLAN and observation period consistent between measurements.
+
+| Observation | Baseline | After the control | Evidence |
+|---|---|---|---|
+| Expected role | | | |
+| Operational mode | | | |
+| Assigned VLAN | | | |
+| Approved traffic | | | |
+
+An endpoint with voice and data service may have two documented VLANs. Check the intended service before treating that as a mismatch.
+
+[Download the CSV worksheet](docs/observations.csv) · [Cisco](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan-trunks.pdf#page=19)
+
+---
+
+[MIT](LICENSE) for original contributions by Michael Robles. Third-party code, brands and assets retain their own terms.
+
+---
+
+<a id="original"></a>
+
 # How-To: DTP VLAN Hopping - convertir interfaz de acceso en trunk
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
